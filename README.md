@@ -65,7 +65,7 @@ classDiagram
     SalariosClient ..> Registry : lookup
 ```
 
-## Explicación didáctica (clases y flujo)
+## Explicación  (clases y flujo)
 
 - `SalariosInterface`:
   - Interfaz remota que declara el contrato del servicio.
@@ -144,9 +144,6 @@ Nota: si `rmiregistry` no se encuentra en el `PATH`, puede ser necesario usar la
   - Añadir métodos para actualizar celdas concretas.
   - Autenticación/seguridad para el acceso remoto.
 
----
 
-Si quieres, puedo:
-- Añadir ejemplos de código en las clases concretas.
-- Crear scripts de automatización para compilar y ejecutar.
-- Ejecutar una prueba local aquí en el contenedor para verificar pasos.
+
+
