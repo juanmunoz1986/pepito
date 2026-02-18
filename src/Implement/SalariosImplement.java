@@ -37,7 +37,7 @@ public class SalariosImplement extends UnicastRemoteObject implements SalariosIn
      * UnicastRemoteObject exporta el objeto al construirse (abre un puerto en el servidor).
      */
     public SalariosImplement() throws RemoteException {
-        super();
+        super(); // Llama al constructor de UnicastRemoteObject para exportar este objeto
     }
 
     /**
@@ -85,7 +85,11 @@ public class SalariosImplement extends UnicastRemoteObject implements SalariosIn
             for (int i = 0; i < numEmpleados; i++) {
                 suma += matrizSalarios[i][j];
             }
-            promedioPorMes[j] = numEmpleados > 0 ? suma / numEmpleados : 0;
+            if (numEmpleados > 0) {
+                promedioPorMes[j] = suma / numEmpleados;
+            } else {
+                promedioPorMes[j] = 0;
+            }
         }
 
         /* --- Bloque 4: Total pagado en toda la matriz --- */

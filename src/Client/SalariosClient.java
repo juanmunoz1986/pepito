@@ -49,7 +49,7 @@ public class SalariosClient {
             }
 
             /* --- Bloque 2: Conectar con el servidor RMI (lookup del objeto "Salarios") --- */
-            SalariosInterface servicio = (SalariosInterface) Naming.lookup("rmi://localhost:1099/Salarios");
+            SalariosInterface servicio = (SalariosInterface) Naming.lookup("Salarios");
 
             /* --- Bloque 3: Invocar métodos remotos (la ejecución ocurre en el servidor) --- */
             servicio.llenarMatrizSalarios(numEmpleados, numMeses);
