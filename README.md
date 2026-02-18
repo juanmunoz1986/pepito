@@ -135,7 +135,7 @@ java -cp bin Client.SalariosClient
 
 Nota: si `rmiregistry` no se encuentra en el `PATH`, puede ser necesario usar la ruta completa del JDK o ejecutar desde un JDK instalado.
 
-## Consideraciones pedagógicas y extensión
+## Consideraciones 
 
 - Separación clara de responsabilidades: la interfaz define el contrato, la implementación contiene la lógica y el servidor solo publica.
 - RMI simplifica la llamada a métodos remotos pero requiere cuidado con serialización y excepciones (`RemoteException`).
